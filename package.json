@@ -36,7 +36,7 @@
   "license": "ISC",
   "dependencies": {
     "string-width": "^8.2.2",
-    "strip-ansi": "^7.1.0",
+    "strip-ansi": "^8.0.0",
     "wrap-ansi": "^10.0.1"
   },
   "devDependencies": {
